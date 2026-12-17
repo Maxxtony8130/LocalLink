@@ -1,0 +1,110 @@
+LocalLink | Physical Android test evidence | 17 December 2026
+
+APK verification for version 1.0.1
+SHA-256 values computed from the test APK and each installed base.apk
+337d1082dcf70a482dad680f22248c1ddf89d77443c07f9f26cdbeb861f3ece2  LocalLink-arm64.apk
+337d1082dcf70a482dad680f22248c1ddf89d77443c07f9f26cdbeb861f3ece2  M2101K7AI (Android 12)
+337d1082dcf70a482dad680f22248c1ddf89d77443c07f9f26cdbeb861f3ece2  RMX3395 (Android 14)
+
+Android camera service history from the earlier version 1.0 calls
+The following device records are filtered to LocalLink and ordered by device time.
+They document camera operations, independently of the in-call observations in TESTING.md.
+
+M2101K7AI
+12-17 21:58:27 : CONNECT device 1 client for package com.locallink
+12-17 22:03:29 : CONNECT device 0 client for package com.locallink
+12-17 22:03:29 : DISCONNECT device 1 client for package com.locallink
+12-17 22:03:50 : DISCONNECT device 0 client for package com.locallink
+12-17 22:03:59 : CONNECT device 0 client for package com.locallink
+12-17 22:04:47 : CONNECT device 1 client for package com.locallink
+12-17 22:04:47 : DISCONNECT device 0 client for package com.locallink
+12-17 22:04:49 : CONNECT device 0 client for package com.locallink
+12-17 22:04:49 : DISCONNECT device 1 client for package com.locallink
+12-17 22:04:53 : CONNECT device 1 client for package com.locallink
+12-17 22:04:53 : DISCONNECT device 0 client for package com.locallink
+12-17 22:04:57 : CONNECT device 0 client for package com.locallink
+12-17 22:04:57 : DISCONNECT device 1 client for package com.locallink
+12-17 22:04:59 : CONNECT device 1 client for package com.locallink
+12-17 22:04:59 : DISCONNECT device 0 client for package com.locallink
+12-17 22:05:01 : CONNECT device 0 client for package com.locallink
+12-17 22:05:01 : DISCONNECT device 1 client for package com.locallink
+12-17 22:05:19 : DISCONNECT device 0 client for package com.locallink
+12-17 22:06:23 : CONNECT device 1 client for package com.locallink
+12-17 22:06:49 : DISCONNECT device 1 client for package com.locallink
+12-17 22:07:21 : CONNECT device 1 client for package com.locallink
+12-17 22:07:47 : DISCONNECT device 1 client for package com.locallink
+
+RMX3395
+12-17 21:58:26 : CONNECT device 1 client for package com.locallink
+12-17 22:01:46 : CONNECT device 0 client for package com.locallink
+12-17 22:01:46 : DISCONNECT device 1 client for package com.locallink
+12-17 22:01:59 : DISCONNECT device 0 client for package com.locallink
+12-17 22:02:00 : CONNECT device 1 client for package com.locallink
+12-17 22:02:09 : DISCONNECT device 1 client for package com.locallink
+12-17 22:02:17 : CONNECT device 1 client for package com.locallink
+12-17 22:02:33 : DISCONNECT device 1 client for package com.locallink
+12-17 22:02:35 : CONNECT device 1 client for package com.locallink
+12-17 22:05:18 : DISCONNECT device 1 client for package com.locallink
+12-17 22:06:23 : CONNECT device 1 client for package com.locallink
+12-17 22:06:36 : DISCONNECT device 1 client for package com.locallink
+12-17 22:07:21 : CONNECT device 1 client for package com.locallink
+12-17 22:07:42 : DISCONNECT device 1 client for package com.locallink
+
+18 December 2026 | LocalLink 1.0.1 | Real phones on shared Wi-Fi
+
+Xiaomi M2101K7AI was the guest. The realme RMX3395 was the host.
+Clock times below come from the individual devices. Compare times within
+each phone only. Camera service events are in reverse chronological order.
+WebRTC samples show renderer counts and cleanup, with thread IDs removed.
+The clips contain screen video only. Speech was checked separately by the tester.
+
+M2101K7AI
+12-18 00:44:12 : DISCONNECT device 1 client for package com.locallink
+12-18 00:44:05 : CONNECT device 1 client for package com.locallink
+12-18 00:44:05 : DISCONNECT device 0 client for package com.locallink
+12-18 00:44:04 : CONNECT device 0 client for package com.locallink
+12-18 00:43:59 : DISCONNECT device 0 client for package com.locallink
+12-18 00:43:58 : CONNECT device 0 client for package com.locallink
+12-18 00:43:57 : DISCONNECT device 0 client for package com.locallink
+12-18 00:43:56 : CONNECT device 0 client for package com.locallink
+12-18 00:43:55 : DISCONNECT device 0 client for package com.locallink
+12-18 00:43:49 : CONNECT device 0 client for package com.locallink
+12-18 00:43:49 : DISCONNECT device 1 client for package com.locallink
+12-18 00:43:47 : CONNECT device 1 client for package com.locallink
+12-18 00:43:47 : DISCONNECT device 0 client for package com.locallink
+12-18 00:43:45 : CONNECT device 0 client for package com.locallink
+12-18 00:43:45 : DISCONNECT device 1 client for package com.locallink
+12-18 00:42:50 : CONNECT device 1 client for package com.locallink
+
+12-18 00:44:05.593 Camera2Session: Camera device closed.
+12-18 00:44:06.660 EglRenderer: Duration: 4001 ms. Frames received: 119. Dropped: 0. Rendered: 119. Render fps: 29.7.
+12-18 00:44:08.557 EglRenderer: Duration: 4000 ms. Frames received: 87. Dropped: 0. Rendered: 87. Render fps: 21.7.
+12-18 00:44:10.660 EglRenderer: Duration: 4000 ms. Frames received: 120. Dropped: 0. Rendered: 120. Render fps: 30.0.
+12-18 00:44:12.557 EglRenderer: Duration: 4000 ms. Frames received: 120. Dropped: 0. Rendered: 120. Render fps: 30.0.
+12-18 00:44:12.558 rn-webrtc:pc:DEBUG 0 close +1m
+12-18 00:44:12.665 Camera2Session: Camera device closed.
+12-18 00:44:12.786 WebRtcAudioTrackExternal: stopPlayout
+12-18 00:44:12.814 WebRtcAudioRecordExternal: stopRecording
+12-18 00:44:12.896 CameraCapturer: dispose
+12-18 00:44:12.900 PeerConnection.dispose() for 0
+
+RMX3395
+12-18 00:44:11 : DISCONNECT device 1 client for package com.locallink
+12-18 00:43:13 : CONNECT device 1 client for package com.locallink
+12-18 00:43:11 : DISCONNECT device 1 client for package com.locallink
+12-18 00:43:09 : CONNECT device 1 client for package com.locallink
+12-18 00:43:09 : DISCONNECT device 0 client for package com.locallink
+12-18 00:43:02 : CONNECT device 0 client for package com.locallink
+12-18 00:43:02 : DISCONNECT device 1 client for package com.locallink
+12-18 00:42:49 : CONNECT device 1 client for package com.locallink
+
+12-18 00:44:05.979 EglRenderer: Duration: 4000 ms. Frames received: 120. Dropped: 0. Rendered: 120. Render fps: 30.0.
+12-18 00:44:07.889 EglRenderer: Duration: 4001 ms. Frames received: 81. Dropped: 0. Rendered: 81. Render fps: 20.2.
+12-18 00:44:09.984 EglRenderer: Duration: 4004 ms. Frames received: 120. Dropped: 0. Rendered: 120. Render fps: 30.0.
+12-18 00:44:11.886 rn-webrtc:pc:DEBUG 0 close +1m
+12-18 00:44:11.900 EglRenderer: Duration: 4011 ms. Frames received: 121. Dropped: 0. Rendered: 121. Render fps: 30.2.
+12-18 00:44:11.999 Camera2Session: Camera device closed.
+12-18 00:44:12.039 WebRtcAudioTrackExternal: stopPlayout
+12-18 00:44:12.051 WebRtcAudioRecordExternal: stopRecording
+12-18 00:44:12.182 CameraCapturer: dispose
+12-18 00:44:12.190 PeerConnection.dispose() for 0
